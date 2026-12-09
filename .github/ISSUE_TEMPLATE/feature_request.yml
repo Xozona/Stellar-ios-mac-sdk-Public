@@ -1,0 +1,25 @@
+name: "Documentation Improvement"
+description: Suggest an improvement to the published API documentation
+labels: ["documentation", "enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the suggestion. Please describe the gap and who it helps.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is missing or unclear?
+      description: Describe the gap in the documentation.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed improvement
+      description: Describe the change you would like to see.
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Links, examples, or related symbols.

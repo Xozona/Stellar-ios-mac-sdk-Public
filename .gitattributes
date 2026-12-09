@@ -1,0 +1,9 @@
+# Normalize text files and keep generated documentation out of language stats.
+* text=auto eol=lf
+
+*.html linguist-documentation=true linguist-generated=true
+*.svg text
+css/** linguist-vendored=true
+js/** linguist-vendored=true
+docsets/** linguist-vendored=true
+img/** binary

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Stellar developer documentation
+    url: https://developers.stellar.org/docs/tools/sdks
+    about: Guides and tutorials for building on Stellar.
+  - name: Report a security vulnerability
+    url: https://github.com/Xozona/Stellar-ios-mac-sdk-Public/security/advisories/new
+    about: Please report security issues privately, not in a public issue.
