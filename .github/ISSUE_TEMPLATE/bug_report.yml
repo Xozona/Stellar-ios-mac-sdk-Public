@@ -1,0 +1,33 @@
+name: "Documentation Issue"
+description: Report a problem with the published API documentation
+labels: ["documentation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve the documentation. Please do not paste secret seeds or signed transaction envelopes.
+  - type: input
+    id: page
+    attributes:
+      label: Affected page
+      description: Link to the documentation page with the problem.
+      placeholder: "https://xozona.github.io/Stellar-ios-mac-sdk-Public/..."
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong?
+      description: Describe the incorrect, missing, or broken content.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+      description: Describe the correct content or behavior.
+  - type: input
+    id: version
+    attributes:
+      label: SDK version
+      description: The SDK version the documentation was generated from, if known.
